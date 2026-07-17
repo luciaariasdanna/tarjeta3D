@@ -1,0 +1,21 @@
+{
+  "name": "tarjeta3d",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/luciaariasdanna/tarjeta3D#readme",
+  "bugs": {
+    "url": "https://github.com/luciaariasdanna/tarjeta3D/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luciaariasdanna/tarjeta3D.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass --watch scss/styles.scss:css/styles.css"
+  }
+}
