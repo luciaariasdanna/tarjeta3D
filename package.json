@@ -14,9 +14,9 @@
   "author": "",
   "type": "commonjs",
   "main": "index.js",
-"scripts": {
-  "test": "echo \"Pruebas pendientes de configuración.\"",
+  "scripts": {
+  "test": "stylelint \"scss/**/*.scss\"",
   "sass": "sass --watch scss:css"
   }
-  }
-
+ 
+}
