@@ -1,0 +1,74 @@
+@use "utilities" as *;
+
+.accesible-form {
+   background-color: $bg-color;
+   padding: 20px;
+   border-radius: 12px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+   fieldset {
+       border: none;
+       margin: 0;
+       padding: 0;
+   }
+   legend {
+       font-size: 1.5rem;
+       font-weight: bold;
+       margin-bottom: 10px;
+       color: $color-dorso;
+   }
+    .form-group {
+        margin-bottom: 15px;
+        position:relative;
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding:10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        
+            &:focus {
+                outline: 3px solid $color-frente;
+                border-color: transparent
+            }
+            &:not(:placeholder-shown):invalid {
+                border-color: $color-dorso;
+                background-color: #fde8e8;
+
+                &~.error-message {
+                    display: block;
+                }
+            }
+            &:not(:placeholder-shown):valid{border-color: aquamarine;}
+        }
+        .error-message{
+            display: none;
+            color: $color-dorso;
+            font-size: 0.85rem;
+            margin-top: 5px;
+        }
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background-color: $color-frente;
+        color: #ffffff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color $trans-speed ease-in-out;
+
+        &:hover, &:focus {
+        background-color: lighten($color-frente, 15%);
+        }
+    }
+}

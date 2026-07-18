@@ -8,30 +8,52 @@
 </head>
 <body>
     <main class="grid-layout">
-        <div class="card-container">
+        <h1 class="titulo">Tarjetas 3D y Contacto</h1>
+
+        <div class="container card1" tabindex="0" role="button" aria-label="Tarjeta 1">
             <div class="card">
-                <div class="cara front">
+                <div class="cara frente">
                     <h2>Frente de la Tarjeta</h2>
                     <p>Contenido del frente de la tarjeta.</p>
                 </div>
-                <div class="cara back">
+                <div class="cara dorso">
                     <h2>Reverso de la Tarjeta</h2>
                     <p>Contenido del reverso de la tarjeta.</p>
                 </div>
             </div>
         </div>
-        <div class="card-container">
+        <div class="container card2" tabindex="0" role="button" aria-label="Tarjeta 2.">
             <div class="card">
-                <div class="cara front">
+                <div class="cara frente">
                     <h2>Frente de la Tarjeta 2</h2>
                     <p>Contenido del frente de la tarjeta 2.</p>
                 </div>
-                <div class="cara back">
+                <div class="cara dorso">
                     <h2>Reverso de la Tarjeta 2</h2>
                     <p>Contenido del reverso de la tarjeta 2.</p>
                 </div>
             </div>
         </div>
+
+        <section class="form-container">
+            <form action="#" method="post" class="accesible-form">
+                <fieldset>
+                    <legend>Formulario de Contacto</legend>
+                    <div class="form-group">    
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ingrese su nombre completo" aria-describedby="nombre-error" placeholder="Ingrese su nombre">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required placeholder="Ingrese su correo electrónico" aria-describedby="email-error" placeholder="Ingrese su correo electrónico">
+                        <span class="error-message"></span>
+                    </div>
+
+                    <button type="submit">Enviar</button>
+                </fieldset>
+            </form>
+        </section>
     </main>
 </body>
 </html>
